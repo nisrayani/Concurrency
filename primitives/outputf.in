@@ -1,0 +1,10 @@
+[READER THREAD 3] Reading the task
+[READER THREAD 4] Reading the task
+[READER THREAD 1] Reading the task
+[READER THREAD 0] Reading the task
+[READER THREAD 2] Reading the task
+[WRITER THREAD 3] writing the task
+[WRITER THREAD 1] writing the task
+[WRITER THREAD 4] writing the task
+[WRITER THREAD 0] writing the task
+[WRITER THREAD 2] writing the task

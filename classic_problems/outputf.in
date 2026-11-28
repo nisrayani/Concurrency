@@ -1,0 +1,44 @@
+Passenger 1 arrived at the bus stop.
+Passenger 2 arrived at the bus stop.
+Passenger 3 arrived at the bus stop.
+Passenger 4 arrived at the bus stop.
+Passenger 5 arrived at the bus stop.
+Passenger 6 arrived at the bus stop.
+Passenger 7 arrived at the bus stop.
+
+--- Bus #1 arriving ---
+[Bus] Arrived at the stop. Boarding begins.
+    -> Passenger 5 successfully boarded.
+    -> Passenger 1 successfully boarded.
+[Bus] Departed from the stop.
+    -> Passenger 4 successfully boarded.
+    -> Passenger     -> Passenger 3 successfully boarded.
+2 successfully boarded.
+Passenger 8 arrived at the bus stop.
+Passenger 9 arrived at the bus stop.
+Passenger 10 arrived at the bus stop.
+Passenger 11 arrived at the bus stop.
+Passenger 12 arrived at the bus stop.
+Passenger 13 arrived at the bus stop.
+Passenger 14 arrived at the bus stop.
+Passenger 15 arrived at the bus stop.
+
+--- Bus #2 arriving ---
+[Bus] Arrived at the stop. Boarding begins.
+    -> Passenger 9 successfully boarded.
+    -> Passenger 10 successfully boarded.
+[Bus] Departed from the stop.
+    -> Passenger 7 successfully boarded.
+    -> Passenger 8 successfully boarded.
+    -> Passenger 6 successfully boarded.
+
+--- Bus #3 arriving ---
+[Bus] Arrived at the stop. Boarding begins.
+    -> Passenger 11 successfully boarded.
+    -> Passenger 12 successfully boarded.
+    -> Passenger 15 successfully boarded.
+    -> Passenger 13 successfully boarded.
+    -> Passenger 14 successfully boarded.
+[Bus] Departed from the stop.
+
+All simulation threads completed.
